@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+python-dotenv
+nltk
+scikit-learn
+sentence-transformers
+torch
+pymupdf
+streamlit
